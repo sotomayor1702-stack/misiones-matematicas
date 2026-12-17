@@ -417,13 +417,14 @@ var PM2_MISSIONS=[
   {q:"El grado del polinomio 4x − x³ + 2 es…",opts:["1","4","2","3"],a:3,why:"El exponente mayor es 3, en el término −x³."},
   {q:"¿Cuál par son términos semejantes?",opts:["2x y 2y","5a² y −3a²","7x² y 7x","4m y 4"],a:1,why:"5a² y −3a² comparten letra y exponente."}]},
 
-{id:"pm2-3",title:"Operaciones con monomios y binomios",sub:"Exponentes, signos y fracciones",
- hook:"Multiplicar x² por x³ es como juntar dos equipos de factores: 2 factores x más 3 factores x dan 5. Las reglas de exponentes son atajos para no escribir todo.",
+{id:"pm2-3",title:"Operaciones con monomios y binomios",sub:"Exponentes, signos y factorización",
+ hook:"Multiplicar x² por x³ es como juntar dos equipos de factores: 2 factores x más 3 factores x dan 5. Las reglas de exponentes son atajos para no escribir todo. Y factorizar es el camino de regreso: deshacer una multiplicación sacando el factor común.",
  idea:["Al <b>multiplicar</b> potencias de la misma base, los exponentes se <b>suman</b>: x² · x³ = x⁵.",
   "Al <b>dividir</b>, los exponentes se <b>restan</b>: x⁷ ÷ x³ = x⁴.",
   "Regla de signos: signos iguales dan +, signos diferentes dan −. (−3x)(−2x) = +6x².",
-  "Para multiplicar binomios, cada término del primero multiplica a cada término del segundo: (x + 3)(x + 5) = x² + 8x + 15."],
- formula:"(3x²)(4x³) = 12x⁵ &nbsp;·&nbsp; 12x⁵ ÷ 3x² = 4x³",
+  "Para multiplicar binomios, cada término del primero multiplica a cada término del segundo: (x + 3)(x + 5) = x² + 8x + 15.",
+  "<b>Factorizar por factor común</b> es deshacer esa multiplicación: busca el monomio mayor que divide a todos los términos y sácalo del paréntesis. En el binomio 6x² + 9x el factor común es 3x: queda 3x(2x + 3). En el trinomio 6x³ − 9x² + 3x es 3x: queda 3x(2x² − 3x + 1). ¡No olvides el 1 cuando un término es igual al factor común!"],
+ formula:"(3x²)(4x³) = 12x⁵ &nbsp;·&nbsp; 12x⁵ ÷ 3x² = 4x³ &nbsp;·&nbsp; 6x² + 9x = 3x(2x + 3)",
  diagram:"exponents",
  example:{problem:"Calcula (2x + 1)(x + 4).",
   steps:["Multiplica 2x por cada término del segundo binomio: 2x·x = <span class='math'>2x²</span> y 2x·4 = <span class='math'>8x</span>.",
@@ -432,13 +433,13 @@ var PM2_MISSIONS=[
    "Suma términos semejantes (8x + x = 9x): <span class='math'>2x² + 9x + 4</span>."]},
  cards:[["x⁴ · x² = ?","x⁶. Al multiplicar, los exponentes se suman."],
   ["x⁹ ÷ x⁴ = ?","x⁵. Al dividir, los exponentes se restan."],
-  ["(−5x)(3x) = ?","−15x². Signos diferentes dan negativo."],
+  ["Factoriza 9x³ − 6x² + 3x","Factor común 3x: queda 3x(3x² − 2x + 1)."],
   ["Factor común de 6x² + 9x","3x. Queda 3x(2x + 3)."]],
  quiz:[
   {q:"(5x³)(2x²) es igual a…",opts:["7x⁵","10x⁶","10x⁵","7x⁶"],a:2,why:"5·2 = 10 y los exponentes se suman: 3 + 2 = 5."},
   {q:"20x⁶ ÷ 4x² es igual a…",opts:["5x³","16x⁴","5x⁴","5x⁸"],a:2,why:"20÷4 = 5 y los exponentes se restan: 6 − 2 = 4."},
   {q:"(−4x)(−3x) es igual a…",opts:["−12x²","−12x","12x","12x²"],a:3,why:"Signos iguales dan positivo: 12x²."},
-  {q:"(x + 2)(x + 6) es igual a…",opts:["x² + 12","x² + 8x + 12","x² + 8x + 8","2x + 8"],a:1,why:"x² + 6x + 2x + 12 = x² + 8x + 12."},
+  {q:"Al factorizar el trinomio 9x³ − 6x² + 3x por factor común queda…",opts:["3(3x³ − 2x² + x)","3x(3x² − 2x + 1)","x(9x² − 6x + 3)","3x(3x² − 2x)"],a:1,why:"El factor común mayor es 3x; al dividir cada término entre 3x queda 3x² − 2x + 1."},
   {q:"Al factorizar 10x² − 15x por factor común queda…",opts:["5x(2x − 3)","5(2x² − 3x)","10x(x − 15)","x(10x − 15)"],a:0,why:"El factor común mayor es 5x: 5x(2x − 3)."}]},
 
 {id:"pm2-4",title:"Productos notables y factorización",sub:"Trinomios, polinomios y atajos famosos",
@@ -514,6 +515,8 @@ var PM2_MISSIONS=[
   {q:"Si 5x − 3 = 2x + 9, entonces x vale…",opts:["2","4","6","12"],a:1,why:"3x = 12, así que x = 4. Comprueba: 20 − 3 = 8 + 9 = 17."}]}
 ];
 /* ============ Videos verificados (YouTube, en español) ============ */
+/* ============ Ejemplos adicionales: 2 por misión (3 en total con example) ============ */
+var EXTRA_EXAMPLES={"pm2-1": [{"problem": "Traduce: «La mitad de un número, aumentada en 6».", "steps": ["Llama <span class='math'>x</span> al número desconocido.", "«La mitad de un número» es dividir entre 2: <span class='math'>x/2</span>.", "«Aumentada en 6» significa sumar 6: <span class='math'>x/2 + 6</span>.", "Si el número fuera 10: 10/2 + 6 = 11."]}, {"problem": "Traduce: «El doble de la suma de un número y 3».", "steps": ["Llama <span class='math'>x</span> al número desconocido.", "Primero escribe la suma: <span class='math'>x + 3</span>.", "Como se toma el doble de toda la suma, usa paréntesis: <span class='math'>2(x + 3)</span>.", "Si x = 4: 2(4 + 3) = 14. No es lo mismo que 2x + 3."]}], "pm2-2": [{"problem": "Identifica las partes del monomio −9y⁴.", "steps": ["El número con su signo es el coeficiente: <span class='math'>−9</span>.", "La letra es la variable: <span class='math'>y</span>.", "El exponente de la variable es <span class='math'>4</span>.", "Es un monomio de <span class='math'>grado 4</span>."]}, {"problem": "Reduce 5x² + 3x − 2x² + 7 y clasifica el resultado.", "steps": ["Busca términos semejantes: 5x² y −2x² tienen la misma letra y exponente.", "Réstalos: 5x² − 2x² = <span class='math'>3x²</span>.", "Los demás términos no se pueden juntar: queda <span class='math'>3x² + 3x + 7</span>.", "Tiene 3 términos: es un <span class='math'>trinomio de grado 2</span>."]}], "pm2-3": [{"problem": "Factoriza por factor común: 8x² + 12x.", "steps": ["Busca el factor común mayor: 8 y 12 comparten el 4, y ambos términos tienen x. Es <span class='math'>4x</span>.", "Divide cada término entre 4x: 8x² ÷ 4x = 2x y 12x ÷ 4x = 3.", "Escribe el factor común fuera del paréntesis: <span class='math'>4x(2x + 3)</span>.", "Comprueba multiplicando: 4x·2x + 4x·3 = 8x² + 12x. ✓"]}, {"problem": "Factoriza por factor común: 6x³ − 9x² + 3x.", "steps": ["El factor común mayor es <span class='math'>3x</span>: divide a 6, 9 y 3, y está en los tres términos.", "Divide cada término entre 3x: 6x³ ÷ 3x = 2x², −9x² ÷ 3x = −3x y 3x ÷ 3x = 1.", "Escribe el resultado: <span class='math'>3x(2x² − 3x + 1)</span>.", "Comprueba: 3x·2x² − 3x·3x + 3x·1 = 6x³ − 9x² + 3x. ✓"]}], "pm2-4": [{"problem": "Desarrolla el binomio al cuadrado (3x − 2)².", "steps": ["Eleva al cuadrado el primer término: (3x)² = <span class='math'>9x²</span>.", "Calcula el doble producto: 2·(3x)·(−2) = <span class='math'>−12x</span>.", "Eleva al cuadrado el segundo término: (−2)² = <span class='math'>4</span>.", "Resultado: <span class='math'>9x² − 12x + 4</span>."]}, {"problem": "Factoriza x² − 3x − 10.", "steps": ["Busca dos números que multiplicados den −10 y sumados den −3.", "Como el producto es negativo, los números tienen signos opuestos: <span class='math'>−5 y 2</span>, porque (−5)(2) = −10 y −5 + 2 = −3.", "Escribe los binomios: <span class='math'>(x − 5)(x + 2)</span>.", "Comprueba multiplicando: x² + 2x − 5x − 10 = x² − 3x − 10. ✓"]}], "pm2-5": [{"problem": "La cuenta de una comida es de $400 y dejas 15% de propina. ¿Cuánto pagas en total?", "steps": ["Convierte el porcentaje a decimal: 15% = <span class='math'>0.15</span>.", "Calcula la propina: 400 × 0.15 = <span class='math'>60</span>.", "Suma la cuenta y la propina: 400 + 60 = <span class='math'>460</span>.", "Pagas $460 en total."]}, {"problem": "Un artículo de $500 tiene 20% de descuento y, sobre el precio ya rebajado, otro 10% de descuento. ¿Cuánto pagas?", "steps": ["Con el primer descuento pagas el 80%: 500 × 0.80 = <span class='math'>400</span>.", "El segundo descuento se aplica sobre $400, no sobre $500: pagas el 90% de 400.", "Calcula: 400 × 0.90 = <span class='math'>360</span>.", "Pagas $360. El descuento total no es 30%, porque el segundo se calculó sobre un precio menor."]}], "pm2-6": [{"problem": "Resuelve 2x + 9 = 25.", "steps": ["Resta 9 en ambos lados: <span class='math'>2x = 16</span>.", "Divide ambos lados entre 2: <span class='math'>x = 8</span>.", "Comprueba sustituyendo: 2(8) + 9 = 16 + 9 = 25. ✓"]}, {"problem": "Resuelve 5x − 4 = 2x + 11.", "steps": ["Resta 2x en ambos lados para juntar las x: <span class='math'>3x − 4 = 11</span>.", "Suma 4 en ambos lados: <span class='math'>3x = 15</span>.", "Divide entre 3: <span class='math'>x = 5</span>.", "Comprueba: 5(5) − 4 = 21 y 2(5) + 11 = 21. ✓"]}]};
 var VIDEOS={
 "pm2-1":[["UNWFLuUfiX4","LENGUAJE ALGEBRAICO Superfácil - Para principiantes PARTE 1","Daniel Carreón","4:36"],
  ["zut8H1BaoFU","Traducción de lenguaje común a algebraico","math2me","6:35"]],
@@ -569,15 +572,15 @@ var EXERCISES={
  "Divide los monomios: 24x⁷ ÷ 6x³.",
  "Divide los monomios: (−18y⁵) ÷ (3y²).",
  "Multiplica los binomios: (2x + 3)(x + 5).",
- "Multiplica los binomios: (x − 4)(x + 7).",
+ "Factoriza por factor común el binomio: 14x³ − 21x².",
  "Multiplica los binomios: (3x − 2)(2x + 5).",
  "Multiplica: 5x(2x² − 3x + 4).",
  "Factoriza por factor común: 12x² + 18x.",
  "Factoriza por factor común: 20a³ − 15a².",
- "Multiplica los binomios: (2x + 1)(2x − 3).",
+ "Factoriza por factor común el trinomio: 10x³ + 15x² − 5x.",
  "Divide: (6x² + 9x) ÷ (3x).",
  "Un rectángulo mide (x + 4) cm de largo y (x + 2) cm de ancho. Escribe y desarrolla la expresión de su área.",
- "Multiplica los monomios: (4x²y)(−2xy³).",
+ "Factoriza por factor común: 16a⁴b − 24a³b².",
  "Simplifica paso a paso: ((10x⁵) ÷ (2x²)) · (3x)."],
 "pm2-4":[
  "Desarrolla el binomio al cuadrado: (x + 7)².",
@@ -633,7 +636,7 @@ var EXERCISES={
 var ERRORS={
 "pm2-1":["Escribir «cinco menos que un número» como 5 − x: lo correcto es x − 5.","Confundir «el doble» (2x) con «al cuadrado» (x²)."],
 "pm2-2":["Contar mal los términos: los separa el signo + o −, no la multiplicación.","Olvidar el signo del coeficiente: en −7x³ el coeficiente es −7."],
-"pm2-3":["Sumar exponentes al sumar términos: x² + x³ no es x⁵; eso solo pasa al multiplicar.","Olvidar la regla de signos: (−)(−) da positivo."],
+"pm2-3":["Sumar exponentes al sumar términos: x² + x³ no es x⁵; eso solo pasa al multiplicar.","Olvidar la regla de signos: (−)(−) da positivo.","Al factorizar, sacar un factor que no es el mayor (solo el número o solo la letra) u olvidar el 1: 6x³ − 9x² + 3x = 3x(2x² − 3x + 1), no 3x(2x² − 3x)."],
 "pm2-4":["Creer que (a + b)² = a² + b²: falta el término del medio, 2ab.","Buscar números que sumen el término independiente y multipliquen el coeficiente de x: es al revés."],
 "pm2-5":["Restar el porcentaje como si fueran pesos: 20% de descuento no es $20 menos.","Multiplicar por 0.20 cuando hay 20% de descuento: pagas el 80%, o sea ×0.80."],
 "pm2-6":["«Pasar» un término sin cambiar la operación: si suma, pasa restando.","No comprobar la solución sustituyéndola en la ecuación original."]
@@ -1042,15 +1045,17 @@ function viewMission(r,m){
 
  /* 1 Lectura */
  var idea=m.idea.map(function(x){return "<li>"+x+"</li>";}).join("");
- var steps=m.example.steps.map(function(s,i){
-  return '<div class="step-item"><span class="sn">'+(i+1)+'</span><p>'+s+'</p></div>';}).join("");
+ var examplesHTML=[m.example].concat(EXTRA_EXAMPLES[m.id]||[]).map(function(ex,ei){
+   return '<p class="problem"><b>Ejemplo '+(ei+1)+'.</b> '+ex.problem+'</p>'
+    +ex.steps.map(function(s,i){
+      return '<div class="step-item"><span class="sn">'+(i+1)+'</span><p>'+s+'</p></div>';}).join("");}).join("");
  var errs=(ERRORS[m.id]||[]).map(function(e){return "<li>"+e+"</li>";}).join("");
  var reading='<section class="block reading" id="sec-lectura">'+sectionHead(1,"Material de lectura",a.reading,false)
   +'<h3>Idea central</h3><p class="hook">'+m.hook+'</p>'
   +'<h3>Conceptos clave</h3>'+DIAGRAMS[m.diagram](r.color)
   +'<ul class="idea-list">'+idea+'</ul>'
   +'<div class="formula">'+m.formula+'</div>'
-  +'<h3>Ejemplo resuelto</h3><p class="problem">'+m.example.problem+'</p>'+steps
+  +'<h3>Ejemplos resueltos</h3>'+examplesHTML
   +'<h3>Errores frecuentes</h3><ul class="error-list">'+errs+'</ul>'
   +'<div class="quiz-actions">'+(a.reading
     ?'<span class="badge">✓ Lectura completada</span>'
